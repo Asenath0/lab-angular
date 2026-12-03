@@ -1,24 +1,12 @@
 import { Component, signal } from '@angular/core';
-import {RouterModule} from '@angular/router';
-import {Home} from './home/home';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [Home, RouterModule],
-  template: `
-    <main>
-      <header class="brand-name">
-        <img class="brand-logo" src="/assets/logo.svg" alt="logo" aria-hidden="true" />
-      </header>
-      <section class="content">
-        <router-outlet></router-outlet>
-      </section>
-
-    </main>
-  `,
+  imports: [RouterOutlet],
+  templateUrl: './app.html',
   styleUrl: './app.css'
 })
-
 export class App {
-  protected readonly title = signal('homes');
+  protected readonly title = signal('lab-j');
 }

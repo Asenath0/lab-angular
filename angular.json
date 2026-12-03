@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "lab-i": {
+    "lab-j": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -22,8 +22,7 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              },
-              "src/assets"
+              }
             ],
             "styles": [
               "src/styles.css"
@@ -57,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "lab-i:build:production"
+              "buildTarget": "lab-j:build:production"
             },
             "development": {
-              "buildTarget": "lab-i:build:development"
+              "buildTarget": "lab-j:build:development"
             }
           },
           "defaultConfiguration": "development"
