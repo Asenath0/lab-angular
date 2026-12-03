@@ -1,0 +1,13 @@
+@if (person) {
+  <div class="card">
+    <span class="id">#{{ id }}</span>
+    <h2 class="name">{{ person.firstName }} {{ person.lastName }}</h2>
+    <p class="age">Wiek: {{ person.age }}</p>
+    <div class="address">
+      <div>{{ person.address?.street }}</div>
+      <div>{{ person.address?.postCode }} {{ person.address?.city }}</div>
+    </div>
+  </div>
+} @else {
+  <p class="not-found">Person not found</p>
+}

@@ -1,0 +1,68 @@
+:host {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+form {
+  width: 360px;
+  padding: 2rem;
+  border-radius: 16px;
+  background: #fefefe;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  font-family: Arial, sans-serif;
+  color: #555;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-row label {
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.form-row input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #333;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.form-row input:focus {
+  outline: 2px solid #a3a9b4;
+  border-color: transparent;
+}
+
+.address-section {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f2f2f2;
+}
+
+button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: #fefefe;
+  font-size: 1em;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #444;
+}

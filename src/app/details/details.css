@@ -1,0 +1,48 @@
+.card {
+  position: relative;
+  width: 320px;
+  border-radius: 16px;
+  background: #333;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  font-family: system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.id {
+  position: absolute;
+  top: 0.75rem;
+  left: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #a3a9b4;
+}
+
+.name {
+  margin: 1.5rem 1rem 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fefefe;
+}
+
+.age {
+  margin: 0 1rem 1.5rem;
+  font-size: 0.95rem;
+  color: #a3a9b4;
+}
+
+.address {
+  padding: 1rem;
+  background: #fefefe;
+  color: #4b5563;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: right;
+}
+
+.not-found {
+  color: #b91c1c;
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+}
+
