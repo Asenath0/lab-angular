@@ -11,6 +11,7 @@
       <button type="button" (click)="addTask()">{{isProcessing ? "Processing..." : "Add Task"}}</button>
     </form>
 
+    <button type="button" (click)="archiveCompleted()" [disabled]="isProcessing">Archive Completed</button>
     <div class="tasks">
         @for ( task of tasks; track task.id) {
             <div class='task {{task.completed ? "completed" : ""}}'>

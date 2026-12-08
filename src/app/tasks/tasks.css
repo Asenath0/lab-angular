@@ -49,21 +49,21 @@
   cursor: not-allowed;
 }
 
-.new-task button {
+button {
   margin-top: 0.5rem;
   padding: 0.75rem 1.2rem;
   background-color: #333;
   color: #fff;
   border: none;
-  border-radius: 8px;
-  font-family: inherit;
+  border-radius: 8px;  
+  font-family: Arial, sans-serif;
   font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
   transition: background-color 0.2s;
 }
 
-.new-task button:hover {
+button:hover {
   background-color: #555;
 }
 
